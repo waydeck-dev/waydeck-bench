@@ -1,0 +1,9 @@
+/target
+/results/*.hevc
+/results/*.h264
+/results/*.ivf
+/results/*.y4m
+/results/*.yuv
+/results/*.mp4
+/results/*.log
+/tmp/
